@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:linkz:proposal:ir",
+  "title": "Proposed ir",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "kind",
+    "id",
+    "scope",
+    "payload"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "linkz-ir/1"
+    },
+    "kind": {
+      "enum": [
+        "claim",
+        "hypothesis",
+        "assumption",
+        "observation",
+        "evidence",
+        "experiment",
+        "result",
+        "dependency",
+        "impact",
+        "decision",
+        "tube"
+      ]
+    },
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "scope": {
+      "type": "string",
+      "minLength": 1
+    },
+    "payload": {
+      "type": "object"
+    },
+    "references": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    }
+  },
+  "additionalProperties": false
+}

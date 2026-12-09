@@ -1,0 +1,84 @@
+{
+  "schema_version": "linkz-registry/1",
+  "snapshot_date": "2026-12-09",
+  "projects": [
+    {
+      "name": "LAMB",
+      "repository": "https://github.com/clickbytes/LAMB",
+      "observed_main_commit": "6e4ad6d0654a35786e29ca0f3e8bcd78bb4f7471",
+      "submodule_path": "vendor/LAMB",
+      "role": "Preferred semantic language; no compiler observed",
+      "integration_status": "proposed",
+      "runtime_required": false
+    },
+    {
+      "name": "omnithreads",
+      "repository": "https://github.com/clickbytes/omnithreads",
+      "observed_main_commit": "0b27c0c0abd49823188c84d1fbc762dc162e1a03",
+      "submodule_path": "vendor/omnithreads",
+      "role": "Candidate work/execution adapter; existing read-only GitHub P1",
+      "integration_status": "proposed",
+      "runtime_required": false
+    },
+    {
+      "name": "MATTER",
+      "repository": "https://github.com/clickbytes/MATTER",
+      "observed_main_commit": "085534e86d0b36ae0a66dfe65c97a07ce590c74b",
+      "submodule_path": "vendor/MATTER",
+      "role": "Optional relational/provenance backend",
+      "integration_status": "proposed",
+      "runtime_required": false
+    },
+    {
+      "name": "MOSAIC",
+      "repository": "https://github.com/clickbytes/MOSAIC",
+      "observed_main_commit": "0bc54db0b95e026c47a5a55d0efdf1703a6a8b30",
+      "submodule_path": null,
+      "role": "Graph methodology and participant",
+      "integration_status": "proposed",
+      "runtime_required": false
+    },
+    {
+      "name": "NOVA",
+      "repository": "https://github.com/clickbytes/NOVA",
+      "observed_main_commit": "8c82155ae1ead8d1d0085012a99d6682213ee12e",
+      "submodule_path": null,
+      "role": "Reference only; MATTER has a nested pinned NOVA",
+      "integration_status": "proposed",
+      "runtime_required": false
+    },
+    {
+      "name": "BABE",
+      "repository": "https://github.com/clickbytes/BABE",
+      "observed_main_commit": "5b125bc0c07e5284edc23965d15fd794762716e2",
+      "submodule_path": null,
+      "role": "Research participant",
+      "integration_status": "proposed",
+      "runtime_required": false
+    },
+    {
+      "name": "NICEIL",
+      "repository": "https://github.com/clickbytes/NICEIL",
+      "observed_main_commit": "855b681e4534351634962480db4592c4d51eea2a",
+      "submodule_path": null,
+      "role": "Participant; lineage case",
+      "integration_status": "proposed",
+      "runtime_required": false
+    },
+    {
+      "name": "research-boilerplate",
+      "repository": "https://github.com/clickbytes/research-boilerplate",
+      "observed_main_commit": "fe82799afb43a86f905192bdb4c6ac98fd179efc",
+      "submodule_path": null,
+      "role": "Methodology reference; adapted, not vendored",
+      "integration_status": "proposed",
+      "runtime_required": false
+    }
+  ],
+  "unresolved": [
+    {
+      "name": "ANDROMEDA",
+      "reason": "Could not resolve repository; not pinned."
+    }
+  ]
+}

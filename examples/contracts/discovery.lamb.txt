@@ -1,0 +1,5 @@
+// Illustrative notation only — not executable LAMB
+Tube<Discovery> t = NOVA.Result("R042").Package();
+Governor.Propose(t).To(MATTER, OmniThreads, LAMB)
+    .Require(IndependentEvidence, TargetScope);
+Pivot(LAMB).Require(IndependentReview, ExternalAuthorization);

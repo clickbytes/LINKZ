@@ -1,0 +1,9 @@
+[submodule "vendor/LAMB"]
+	path = vendor/LAMB
+	url = https://github.com/clickbytes/LAMB.git
+[submodule "vendor/omnithreads"]
+	path = vendor/omnithreads
+	url = https://github.com/clickbytes/omnithreads.git
+[submodule "vendor/MATTER"]
+	path = vendor/MATTER
+	url = https://github.com/clickbytes/MATTER.git

@@ -1,0 +1,5 @@
+# Adaptive laboratory — exploratory research
+
+Evaluate a fixed rule policy first, then offline counterfactual replay (explicitly account for unobserved outcomes), contextual bandits and constrained reinforcement learning on frozen training/test workloads. Possible reward: verified utility + useful negative information + attributable downstream value - token/compute cost - duplicate effort - error cost. Define units, weights and delayed credit before runs. Treat safety violations as hard constraints rather than tradeable reward; do not reward raw publication count or model agreement.
+
+Learning levels: LAMB operation, Tube, experiment, project and portfolio. Compare fixed versus adaptive granularity. Agents may propose candidate code and tests, but a separate frozen oracle must evaluate both; never let candidate code edit tests, policy or its own authority. LINKZ may research its own routing strategies in isolated environments. No online RL, real self-modification or model training in this delivery.

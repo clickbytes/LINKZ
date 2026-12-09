@@ -1,0 +1,3 @@
+# Offline concept demonstrator
+
+Open index.html in a modern browser directly from a checkout. All UI is English. No server, credentials, LLM, real GitHub write or network is required. The simulation presents deterministic scenario events, candidate links, Tube provenance, policy checks, conditional pivot and retraction, Knowledge Zones, history, illustrative LAMB and JSON views, plan and synthetic indicators. The source case is distinguished from simulated downstream actions. Use node --test tests/simulation.test.cjs for bounded engine checks. It is not a research engine, security boundary, compiler or measured benchmark.
