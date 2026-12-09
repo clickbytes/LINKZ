@@ -42,3 +42,9 @@ git submodule update --init --recursive
 The prototype uses synthetic data and a deterministic simulation. No live agent, remote write, LAMB compiler, scientific inference engine or trained policy is provided. No performance, novelty or scientific superiority is claimed. A simpler graph or database may be sufficient. Upstream projects remain independent and unchanged. All research conclusions are open.
 
 This proposal adapts the principles of [research-boilerplate](https://github.com/clickbytes/research-boilerplate) and [MOSAIC GRP](https://github.com/clickbytes/MOSAIC/tree/main/framework); it is not a drop-in implementation of either framework.
+
+## Licence
+
+Public domain. Everything written for this project (text, data and code) is dedicated to the public domain under [CC0 1.0](LICENSE): no rights are claimed, and anyone may copy, change and use it for any purpose without asking. Third-party material keeps its own licence; it is listed in [`CREDITS.md`](CREDITS.md) and marked file by file in [`REUSE.toml`](REUSE.toml).
+
+If you think I deserve a contribution, please put my name somewhere in credits list. That should warm my heart <3
