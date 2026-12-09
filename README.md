@@ -1,44 +1,52 @@
 # LINKZ — Linked Intelligence & Knowledge Zones
 
-**Hypothetical research proposal · v0.0.1 · not a working autonomous laboratory**
+**v0.0.2 · Hypothetical research proposal · Independent projects. Shared knowledge. Coordinated evolution.**
 
-What if the unit of AI-assisted research were not an agent or a repository, but an interconnected laboratory? A discovery in one project could trigger validation in three others and, after independent review and authorization, justify an alternative direction in one. LINKZ proposes an evidence-driven governance layer that coordinates this process without equating information exchange with scientific proof.
+What if a discovery in one AI research project could trigger independent investigations in three others, expose a limitation in the original result, and justify an alternative research direction in one? LINKZ studies whether a laboratory can coordinate the evolution of its projects through scoped, typed, evidence-linked knowledge exchange rather than isolated agents or shared text alone.
 
-![LINKZ conceptual architecture](docs/assets/architecture.svg)
+![LINKZ laboratory overview](docs/assets/diagrams/01-laboratory-overview.svg)
 
-## Explore
+## A discovery becomes a research reaction
 
-- [Falsifiable research hypotheses](HYPOTHESIS.md)
-- [Architecture and knowledge semantics](docs/ARCHITECTURE.md)
-- [LAMB contracts and typed IR](docs/LAMB_INTEGRATION.md)
-- [Governor, policies and threats](docs/GOVERNOR.md)
-- [Dependency topology and integration boundaries](docs/DEPENDENCIES.md)
-- [Research plan graph (maximum six levels)](research/PLAN_GRAPH.md) and [machine-readable graph](research/graph.json)
-- [Benchmark programme and real lineage case](research/BENCHMARKS.md)
-- [Offline interactive concept demonstrator](prototype/index.html) — download/clone, then open locally; GitHub's file viewer is not an application host.
-- [Open questions](OPEN_QUESTIONS.md) and [agent handoff](AGENTS.md)
+A **Research Cell** is an independent project with its own charter, claims, experiments and authority. Typed **Ports** expose needs and capabilities. A versioned **Link** connects compatible ports. A **Tube** carries immutable knowledge; a **Valve** enforces the exchange policy. A receiving cell may reject, quarantine, investigate or adopt a scoped claim locally. The Governor proposes cross-project actions; the Arbiter and owners enforce permissions. New experiments produce further Tubes. A pivot is a conditional, reviewed change, not a side effect of delivery.
 
-## The idea
+![Second-order discovery cascade](docs/assets/diagrams/10-discovery-cascade.svg)
 
-A **Tube** is an immutable, versioned reference to scoped knowledge, supporting or contradicting evidence, provenance, uncertainty and applicability requirements. The **Governor** routes candidates, proposes bounded work, requests validation, and tracks consequences. **Knowledge Zones** isolate competing assumptions and access domains. A deterministic policy layer enforces authorization; the LLM is advisory, never the source of scientific truth or permissions. A retraction marks dependent work for reassessment; it does not erase history or invalidate independent evidence.
+## Knowledge can be revised
 
-LAMB is the preferred semantic language, OmniThreads a candidate execution and review substrate, MATTER an optional contextual relational backend, and MOSAIC a graph methodology reference. The canonical IR remains independently testable. Dependencies are pinned research snapshots, not proof that interfaces already interoperate.
+A retraction is an event, never deletion. Claims depending on withdrawn support must be reassessed; independent alternative support remains. A shared evidence root does not imply invalid evidence, but must not be counted as independent replication.
 
-## Run locally
+![Selective revision](docs/assets/diagrams/13-scientific-rollback.svg)
+
+## Read the proposal
+
+| Reading path | Chapter |
+|---|---|
+| Start | [Concept book](docs/00-START-HERE.md) · [Visual atlas: 18 diagrams](docs/VISUAL_ATLAS.md) |
+| Foundations | [Vision](docs/01-VISION/README.md) · [Research Cells and graph semantics](docs/02-FOUNDATIONS/README.md) |
+| Exchange | [Ports, Links, Tubes, Valves, provenance](docs/03-KNOWLEDGE-EXCHANGE/README.md) |
+| Intelligence | [Governor, reactions, impact, pivots, revision](docs/04-INTELLIGENCE/README.md) |
+| Technology | [LAMB, IR, OmniThreads, MATTER and alternatives](docs/05-TECHNOLOGY/README.md) |
+| Scenarios | [Worked cases](docs/06-SCENARIOS/README.md) |
+| Research | [Hypotheses](HYPOTHESIS.md) · [LINKZ-Bench](research/BENCHMARKS.md) · [Open questions](OPEN_QUESTIONS.md) |
+| Workbench | [Offline demonstrator](prototype/README.md) · [Design](docs/08-DEMONSTRATOR/README.md) |
+| Governance | [Authority and failure recovery](docs/09-GOVERNANCE/README.md) |
+| Roadmap | [Depth-six plan](research/PLAN_GRAPH.md) · [Canonical graph](research/graph.json) |
+
+## Run the offline concept workbench
 
 ```sh
 git clone https://github.com/clickbytes/LINKZ.git
 cd LINKZ
-# Open prototype/index.html directly in a modern browser.
-# No submodule checkout, LLM, account, server or network is required for the simulation.
+# Open prototype/index.html in a modern browser.
 node --test tests/simulation.test.cjs
 python3 tools/check_plan.py
-# Optional dependency snapshots:
-git submodule update --init --recursive
 ```
 
-## Boundaries
+No network, LLM, server, credentials or checked-out submodules are required by the workbench. The GitHub file viewer does not run HTML. [Submodules and registry](docs/DEPENDENCIES.md) pin LAMB, OmniThreads and MATTER; NOVA is nested under MATTER. Other projects are independent participants or references.
 
-The prototype uses synthetic data and a deterministic simulation. No live agent, remote write, LAMB compiler, scientific inference engine or trained policy is provided. No performance, novelty or scientific superiority is claimed. A simpler graph or database may be sufficient. Upstream projects remain independent and unchanged. All research conclusions are open.
+## Status and limits
 
-This proposal adapts the principles of [research-boilerplate](https://github.com/clickbytes/research-boilerplate) and [MOSAIC GRP](https://github.com/clickbytes/MOSAIC/tree/main/framework); it is not a drop-in implementation of either framework.
+This is a conceptual proposal and synthetic demonstrator, not an autonomous laboratory, compiler, production policy engine or scientific result. LAMB syntax is illustrative. Live adapters, scientific validity, comparative advantage and adaptive learning remain untested. The visual atlas and simulation represent proposed mechanisms, not observed capabilities. [Validation](docs/PROTOTYPE_VALIDATION.md) records bounded checks and gaps. No novelty, performance or generality claim is made.
+
+See [AGENTS.md](AGENTS.md) for research discipline. Negative and tied results are valuable.
