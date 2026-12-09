@@ -1,0 +1,13 @@
+'use strict';
+const test=require("node:test"),assert=require("node:assert/strict"),E=require("../prototype/engine.js");
+const run=(id,o={},step=5)=>E.simulate(E.config(id,o),step);
+test("three eligible routes and unrelated project untouched",()=>{const s=run("discovery");assert.equal(s.routes.filter(r=>r.state==="routed").length,3);assert.equal(s.projects.BABE.status,"idle");assert.equal(s.pivot,"proposed")});
+test("pivot requires simulated authorization and independent review",()=>{assert.equal(run("discovery",{approve:true}).pivot,"authorized (simulation)");assert.equal(run("discovery",{approve:true,review:false}).pivot,"blocked")});
+test("unverified evidence quarantined",()=>assert.ok(run("unverified").routes.every(r=>r.state==="quarantined")));
+test("shared roots are not independent",()=>{const s=run("lineage");assert.deepEqual(s.shared,["AME-A"]);assert.ok(s.routes.every(r=>r.state==="quarantined"))});
+test("conflicting zone isolated",()=>assert.ok(run("contradiction").routes.every(r=>r.state==="zone isolated")));
+test("scope mismatch blocked",()=>assert.ok(run("mismatch").routes.every(r=>r.state==="scope blocked")));
+test("retraction marks routed targets stale and suspends pivot",()=>{const s=run("retraction");assert.equal(s.routes.filter(r=>r.state==="stale").length,3);assert.equal(s.pivot,"suspended");assert.equal(s.projects.BABE.status,"idle")});
+test("resource budget bounded",()=>{const s=run("budget");assert.equal(s.spent,2);assert.equal(s.routes.filter(r=>r.state==="routed").length,1)});
+test("duplicates and self targets excluded; fanout capped",()=>assert.equal(run("discovery",{targets:["NOVA","MATTER","MATTER","LAMB","BABE","NICEIL"]}).routes.length,3));
+test("replay deterministic and phase-bound",()=>{assert.deepEqual(run("discovery"),run("discovery"));assert.equal(run("discovery",{},1).routes.length,0)});
