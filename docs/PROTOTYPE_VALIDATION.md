@@ -17,3 +17,5 @@ Static review: 89 relative links across README, concept book, atlas and open que
 The synthetic engine additionally rejects reserved Cell identifiers that could collide with fixture graph records; it restricts custom identifiers to letters, digits and underscore. The tests remain authored checks, not independent scientific validation.
 
 The DOM harness source was committed after rerunning all 45 assertions against the revised engine. A real-browser acceptance gate remains open.
+
+Final regression: 34 committed engine and structural-contract test cases passed in the JavaScript harness, including the reserved-identifier guard; the 45 DOM-stub interaction assertions passed against that revision. The proposal branch was reconciled with the concurrent CC0 licensing commit on main, retaining the owner's licence, credits, REUSE metadata and dependency guidance.

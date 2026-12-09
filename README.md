@@ -51,3 +51,9 @@ No network, LLM, server, credentials or checked-out submodules are required by t
 This is a conceptual proposal and synthetic demonstrator, not an autonomous laboratory, compiler, production policy engine or scientific result. LAMB syntax is illustrative. Live adapters, scientific validity, comparative advantage and adaptive learning remain untested. The visual atlas and simulation represent proposed mechanisms, not observed capabilities. [Validation](docs/PROTOTYPE_VALIDATION.md) records bounded checks and gaps. No novelty, performance or generality claim is made.
 
 See [AGENTS.md](AGENTS.md) for research discipline. Negative and tied results are valuable.
+
+## Licence
+
+Public domain. Everything written for this project (text, data and code) is dedicated to the public domain under [CC0 1.0](LICENSE): no rights are claimed, and anyone may copy, change and use it for any purpose without asking. Third-party material keeps its own licence; it is listed in [`CREDITS.md`](CREDITS.md) and marked file by file in [`REUSE.toml`](REUSE.toml).
+
+If you think I deserve a contribution, please put my name somewhere in credits list. That should warm my heart <3

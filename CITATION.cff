@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+title: "LINKZ"
+message: "Hypothetical research proposal; not peer reviewed. Cite an exact commit until a release exists."
+type: software
+abstract: >-
+  Linked Intelligence & Knowledge Zones: a hypothetical proposal for an
+  evidence-driven governance layer that coordinates research across linked
+  projects, with typed contracts, a plan graph and an offline simulation.
+authors:
+  - name: "clickbytes"
+repository-code: "https://github.com/clickbytes/LINKZ"
+version: "0.0.2"
+license: CC0-1.0
