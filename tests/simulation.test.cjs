@@ -34,6 +34,7 @@ const checks=function checks(E){
  ["deterministic replay",()=>JSON.stringify(run("retraction"))===JSON.stringify(run("retraction"))],
  ["phase bounded",()=>run("discovery",{},1).routes.length===0&&run("discovery",{},4).results.length===0&&run("discovery",{},6).decisions.length===0],
  ["no action on zero budget",()=>{const s=run("discovery",{budget:0,review:true,approve:true});return s.spent===0&&routed(s).length===0&&s.pivot==="denied"}],
+ ["reserved and ambiguous Cell identifiers are rejected",()=>["SOURCE","ALTERNATIVE","UNRELATED","SYNTHESIS","constructor","A-B"].every(id=>{try{E.addCell(E.config(),{id,name:id,topic:"sparse",domain:"compute"});return false}catch{return true}})],
  ["input state remains immutable",()=>{const c=E.config(),before=JSON.stringify(c);E.simulate(c);return JSON.stringify(c)===before}]
  ];
  return tests;

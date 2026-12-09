@@ -18,6 +18,7 @@ Eight preset scenarios: discovery cascade, unverified hypothesis, shared roots, 
 The simulated history is recomputed from configuration and phase; no persistent shared store, general import/migration, real authority, production security, independent experiment, compiler or live integration is implemented. Local synthetic result text is predefined or edited by the user; no research computation takes place. Export is for inspection; configuration import is not implemented. Browser testing limits are in [validation](../docs/PROTOTYPE_VALIDATION.md).
 
 ```sh
-node --test tests/simulation.test.cjs
+node --test tests/simulation.test.cjs tests/workbench.smoke.test.cjs
 python3 tools/check_plan.py
+python3 tools/check_docs.py
 ```

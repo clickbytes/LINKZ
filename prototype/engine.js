@@ -10,7 +10,7 @@ const LinkzEngine = (function createEngine(){
   const uniq=a=>[...new Set(a)];
   const intersects=(a,b)=>a.some(x=>b.includes(x)||b.includes("*"))||a.includes("*");
   const bounded=(n,max)=>Math.max(0,Math.min(max,Number.isFinite(Number(n))?Math.floor(Number(n)):0));
-  const idOk=x=>typeof x==="string"&&/^[A-Za-z][A-Za-z0-9_-]{0,39}$/.test(x);
+  const idOk=x=>typeof x==="string"&&/^[A-Za-z][A-Za-z0-9_]{0,39}$/.test(x)&&!["SOURCE","ALTERNATIVE","UNRELATED","SYNTHESIS","GOV","ARB","CONSTRUCTOR","PROTOTYPE"].includes(x.toUpperCase())&&!Object.hasOwn(Object.prototype,x);
   const scope=(domain,topic,restrictions=[])=>({domain,topics:[topic],assumptions:["synthetic"],restrictions});
   const evidenceGraph=mode=>{
     if(mode==="shared")return [{id:"root-shared",parents:[],available:true},{id:"root-fit-A",parents:[],available:true},{id:"root-fit-B",parents:[],available:true},{id:"fixture-A",parents:["root-shared","root-fit-A"],available:true},{id:"fixture-B",parents:["root-shared","root-fit-B"],available:true}];
@@ -94,7 +94,7 @@ const LinkzEngine = (function createEngine(){
   }
   function addCell(c,{id,name,topic,domain,zone="A"}){
     id=String(id).trim();name=String(name).trim();topic=String(topic).trim().toLowerCase();domain=String(domain).trim().toLowerCase();
-    if(!idOk(id)||!name||name.length>60||!topic||topic.length>45||!domain||domain.length>45||c.cells.some(x=>x.id.toLowerCase()===id.toLowerCase())||c.cells.length>=24||!c.zones.some(x=>x.id===zone))throw Error("Use a unique identifier (letters, digits, _ or -; starts with a letter), name, topic, domain and existing zone. Maximum 24 cells.");
+    if(!idOk(id)||!name||name.length>60||!topic||topic.length>45||!domain||domain.length>45||c.cells.some(x=>x.id.toLowerCase()===id.toLowerCase())||c.cells.length>=24||!c.zones.some(x=>x.id===zone))throw Error("Use a unique identifier (letters, digits or _; starts with a letter; reserved fixture names excluded), name, topic, domain and existing zone. Maximum 24 cells.");
     const n=clone(c);n.cells.push(makeCell(id,name,[topic],[topic],zone));n.local[id]=makeLocal([domain]);n.zones.find(z=>z.id===zone).allowed_cells.push(id);return n;
   }
   function addLink(c,{from,to,topic="*",state="active",grant="valid",explore=true}){

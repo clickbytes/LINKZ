@@ -1,0 +1,37 @@
+{
+  "schema_version": "linkz-ir/2",
+  "id": "IR-SYN-01",
+  "kind": "result",
+  "payload": {
+    "statement": "Illustrative sparse execution result; not an observed NOVA finding.",
+    "artifact_refs": [
+      "fixture-A",
+      "fixture-B"
+    ]
+  },
+  "scope": {
+    "domain": "compute",
+    "topics": [
+      "sparse"
+    ],
+    "assumptions": [
+      "synthetic"
+    ],
+    "restrictions": [
+      "Only the synthetic workload"
+    ]
+  },
+  "source": {
+    "cell": "NOVA",
+    "record": "synthetic-result",
+    "revision": "fixture-1"
+  },
+  "provenance": [
+    "fixture-A",
+    "fixture-B",
+    "T-SYN-01"
+  ],
+  "losses": [
+    "Projection omits transport policy, separate assessment state and Tube lineage structure; original Tube must remain accessible."
+  ]
+}

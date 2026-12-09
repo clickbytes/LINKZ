@@ -19,7 +19,6 @@ All remain open. IDs in this proposal are stable and must not be reused.
 | Q-0013 | How to prevent self-generated test circularity? | Frozen external oracle and fault injection |
 | Q-0014 | How to manage upstream semantic drift? | Version compatibility and replay |
 | Q-0015 | Can new cross-project questions be useful? | Blinded independent value assessment |
-
 | Q-0016 | When are candidate links worth maintaining? | Compare selective and dense topologies (T17) |
 | Q-0017 | Can scoped semantic equivalence survive translation? | Independent round-trip oracle (T23) |
 | Q-0018 | Can local autonomy coexist with portfolio optimization? | Compare centralized/federated rules (T22, T30) |
@@ -32,6 +31,5 @@ All remain open. IDs in this proposal are stable and must not be reused.
 | Q-0025 | Can a useful new project be proposed without automatic creation? | Blinded feasibility review (T31) |
 
 Known gaps: no working LAMB compiler observed, no live adapter, no complete truth-maintenance implementation, no measured token savings, no scientific validation, no chosen production security or storage architecture, no novelty audit. The demonstrator is intentionally bounded to synthetic events and does not establish these hypotheses.
-
 
 Additional v0.0.2 gaps: full truth maintenance, dynamic semantic inference, authorization transport, persistence/concurrency, independently designed oracle, browser coverage and empirical portfolio value. The workbench only demonstrates bounded synthetic semantics.

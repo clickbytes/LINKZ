@@ -39,8 +39,9 @@ A retraction is an event, never deletion. Claims depending on withdrawn support 
 git clone https://github.com/clickbytes/LINKZ.git
 cd LINKZ
 # Open prototype/index.html in a modern browser.
-node --test tests/simulation.test.cjs
+node --test tests/simulation.test.cjs tests/workbench.smoke.test.cjs
 python3 tools/check_plan.py
+python3 tools/check_docs.py
 ```
 
 No network, LLM, server, credentials or checked-out submodules are required by the workbench. The GitHub file viewer does not run HTML. [Submodules and registry](docs/DEPENDENCIES.md) pin LAMB, OmniThreads and MATTER; NOVA is nested under MATTER. Other projects are independent participants or references.
