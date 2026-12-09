@@ -1,0 +1,95 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:linkz:proposal:v2:assessment",
+  "title": "LINKZ v2 draft assessment",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "tube_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "tube_revision": {
+      "type": "string",
+      "minLength": 1
+    },
+    "target": {
+      "type": "string",
+      "minLength": 1
+    },
+    "integrity": {
+      "enum": [
+        "missing",
+        "available",
+        "digest_verified"
+      ]
+    },
+    "epistemic": {
+      "enum": [
+        "hypothesis",
+        "reported",
+        "checked",
+        "refuted"
+      ]
+    },
+    "independence": {
+      "enum": [
+        "unknown",
+        "shared",
+        "disjoint_recorded",
+        "assessed_independent"
+      ]
+    },
+    "applicability": {
+      "enum": [
+        "unknown",
+        "applicable",
+        "restricted",
+        "incompatible"
+      ]
+    },
+    "delivery": {
+      "enum": [
+        "pending",
+        "received",
+        "quarantined",
+        "failed",
+        "denied"
+      ]
+    },
+    "adoption": {
+      "enum": [
+        "unreviewed",
+        "accepted",
+        "rejected",
+        "stale"
+      ]
+    },
+    "authorization": {
+      "enum": [
+        "not_requested",
+        "pending",
+        "approved",
+        "denied",
+        "expired"
+      ]
+    }
+  },
+  "required": [
+    "id",
+    "tube_id",
+    "tube_revision",
+    "target",
+    "integrity",
+    "epistemic",
+    "independence",
+    "applicability",
+    "delivery",
+    "adoption",
+    "authorization"
+  ],
+  "additionalProperties": false
+}

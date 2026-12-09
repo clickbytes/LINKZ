@@ -1,0 +1,13 @@
+// Illustrative notation only — no LAMB compiler asserted
+Link NOVA.To(MATTER)
+    .Accepts<Result<ExecutionModel>>()
+    .Requires(Scope.Compatible)
+    .Preserves(Provenance.Full)
+    .Allows(Action.ProposeExperiment)
+    .Denies(Action.DirectModification);
+
+On.Receive<Result<ExecutionModel>>()
+    .When(Context.Compatible)
+    .Create<Experiment>()
+    .Compare(Baseline.SQL, Baseline.Datalog)
+    .Publish(Result.WithLimitations);

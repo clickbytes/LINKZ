@@ -1,0 +1,73 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:linkz:proposal:v2:valve",
+  "title": "LINKZ v2 draft valve",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "revision": {
+      "type": "string",
+      "minLength": 1
+    },
+    "allowed_kinds": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "observation",
+          "hypothesis",
+          "evidence",
+          "result",
+          "algorithm",
+          "constraint",
+          "question",
+          "challenge",
+          "retraction",
+          "synthesis",
+          "decision",
+          "capability"
+        ]
+      }
+    },
+    "allowed_zones": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "allow_exploration": {
+      "type": "boolean"
+    },
+    "grant_state": {
+      "enum": [
+        "valid",
+        "missing",
+        "revoked",
+        "expired"
+      ]
+    },
+    "fanout": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "budget": {
+      "type": "number",
+      "minimum": 0
+    }
+  },
+  "required": [
+    "id",
+    "revision",
+    "allowed_kinds",
+    "allowed_zones",
+    "allow_exploration",
+    "grant_state",
+    "fanout",
+    "budget"
+  ],
+  "additionalProperties": false
+}
