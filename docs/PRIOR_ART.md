@@ -1,0 +1,5 @@
+# Prior-art reading queue (not a novelty audit)
+
+Established concepts to compare: truth maintenance and assumption-based TMS; provenance models such as [W3C PROV-O](https://www.w3.org/TR/prov-o/); [nanopublications](https://nanopub.net/); event sourcing; Datalog; knowledge graphs; workflow DAGs; research portfolio optimization. Autonomous research systems and cross-project artifact exchange are relevant. Candidate reading queue: [ScienceClaw](https://github.com/lamm-mit/scienceclaw), [Sakana AI Scientist](https://github.com/SakanaAI/AI-Scientist), [Google AI co-scientist](https://arxiv.org/abs/2502.18864). Treat external entries as not audited in this delivery; verify current versions, claims, licenses and evaluation before adopting them.
+
+Potential research contribution is the combination of scope-qualified, typed, versioned cross-project exchange; dependency-aware revision; constrained governance; and comparative evaluation of a LAMB-oriented representation. Existing techniques may already suffice. No priority claim is made.

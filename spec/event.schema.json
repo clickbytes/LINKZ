@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:linkz:proposal:event",
+  "title": "Proposed event",
+  "type": "object",
+  "required": [
+    "id",
+    "sequence",
+    "kind",
+    "tube_id",
+    "actor",
+    "causal_parents"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "sequence": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "kind": {
+      "enum": [
+        "publish",
+        "route",
+        "verify",
+        "contradict",
+        "propose",
+        "authorize",
+        "deny",
+        "retract",
+        "revalidate"
+      ]
+    },
+    "tube_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "actor": {
+      "type": "string",
+      "minLength": 1
+    },
+    "causal_parents": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "target": {
+      "type": "string",
+      "minLength": 1
+    },
+    "reason": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "additionalProperties": false
+}

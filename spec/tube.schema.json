@@ -1,0 +1,95 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:linkz:proposal:tube",
+  "title": "Proposed tube",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "id",
+    "origin",
+    "revision",
+    "claim",
+    "status",
+    "scope",
+    "evidence",
+    "lineage",
+    "applicability"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "linkz-tube/1"
+    },
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "origin": {
+      "type": "string",
+      "minLength": 1
+    },
+    "revision": {
+      "type": "string",
+      "minLength": 1
+    },
+    "claim": {
+      "type": "string",
+      "minLength": 1
+    },
+    "status": {
+      "enum": [
+        "draft",
+        "unverified",
+        "quarantined",
+        "checked",
+        "retracted",
+        "superseded"
+      ]
+    },
+    "scope": {
+      "type": "string",
+      "minLength": 1
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "lineage": {
+      "type": "object",
+      "required": [
+        "known_roots",
+        "complete"
+      ],
+      "properties": {
+        "known_roots": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "complete": {
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": false
+    },
+    "applicability": {
+      "type": "string",
+      "minLength": 1
+    },
+    "parents": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    }
+  },
+  "additionalProperties": false
+}

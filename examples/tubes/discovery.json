@@ -1,0 +1,20 @@
+{
+  "schema_version": "linkz-tube/1",
+  "id": "T-SYN-0042",
+  "origin": "NOVA",
+  "revision": "synthetic-v1",
+  "claim": "Illustrative sparse relational workload result; not a NOVA finding",
+  "status": "unverified",
+  "scope": "Synthetic sparse workload only",
+  "evidence": [
+    "fixture-A"
+  ],
+  "lineage": {
+    "known_roots": [
+      "synthetic-root-A"
+    ],
+    "complete": false
+  },
+  "applicability": "Independent target validation required",
+  "parents": []
+}

@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:linkz:proposal:policy",
+  "title": "Proposed policy",
+  "type": "object",
+  "required": [
+    "revision",
+    "max_fanout",
+    "budget",
+    "pivot_requires_external_authorization"
+  ],
+  "properties": {
+    "revision": {
+      "type": "string",
+      "minLength": 1
+    },
+    "max_fanout": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "budget": {
+      "type": "number",
+      "minimum": 0
+    },
+    "pivot_requires_external_authorization": {
+      "const": true
+    },
+    "require_target_scope": {
+      "const": true
+    }
+  },
+  "additionalProperties": false
+}
