@@ -9,5 +9,5 @@ abstract: >-
 authors:
   - name: "clickbytes"
 repository-code: "https://github.com/clickbytes/LINKZ"
-version: "0.0.1"
+version: "0.0.2"
 license: CC0-1.0

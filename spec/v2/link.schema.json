@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:linkz:proposal:v2:link",
+  "title": "LINKZ v2 draft link",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "revision": {
+      "type": "string",
+      "minLength": 1
+    },
+    "from_port": {
+      "type": "string",
+      "minLength": 1
+    },
+    "to_port": {
+      "type": "string",
+      "minLength": 1
+    },
+    "valve_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "state": {
+      "enum": [
+        "candidate",
+        "active",
+        "suspended",
+        "revoked"
+      ]
+    },
+    "topics": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    }
+  },
+  "required": [
+    "id",
+    "revision",
+    "from_port",
+    "to_port",
+    "valve_id",
+    "state",
+    "topics"
+  ],
+  "additionalProperties": false
+}

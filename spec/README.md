@@ -1,3 +1,3 @@
-# Draft specifications
+# Specifications
 
-These JSON Schemas describe proposed wire envelopes, not a complete validated protocol. The simulation uses a smaller local state model. Structural validity is not semantic validity, scientific truth or authorization. Unknown schema versions fail closed in a future adapter. Canonicalization/digests, signature verification, transport, persistence, formal semantics and migration require further research.
+[v2 draft contracts](v2/README.md) are the current concept revision. Root-level v1 JSON Schemas remain legacy drafts for historical context, not the current protocol. Structural validation is not scientific truth or authorization. Full semantics and interoperability remain research questions.

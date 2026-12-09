@@ -1,0 +1,78 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:linkz:proposal:v2:event",
+  "title": "LINKZ v2 draft event",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "linkz-event/2"
+    },
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "sequence": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "kind": {
+      "enum": [
+        "publish",
+        "assess",
+        "candidate",
+        "route",
+        "quarantine",
+        "deny",
+        "react",
+        "result",
+        "synthesize",
+        "propose",
+        "authorize",
+        "retract",
+        "revalidate",
+        "settle"
+      ]
+    },
+    "actor": {
+      "type": "string",
+      "minLength": 1
+    },
+    "tube_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "causal_parents": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "target": {
+      "type": "string",
+      "minLength": 1
+    },
+    "reason": {
+      "type": "string",
+      "minLength": 1
+    },
+    "idempotency_key": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "required": [
+    "schema_version",
+    "id",
+    "sequence",
+    "kind",
+    "actor",
+    "tube_id",
+    "causal_parents",
+    "target",
+    "reason",
+    "idempotency_key"
+  ],
+  "additionalProperties": false
+}

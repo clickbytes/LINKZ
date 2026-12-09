@@ -1,0 +1,51 @@
+{
+  "schema_version": "linkz-tube/2",
+  "id": "T-SYN-01",
+  "revision": "r1",
+  "origin": {
+    "cell": "NOVA",
+    "record": "synthetic-result",
+    "revision": "fixture-1"
+  },
+  "kind": "result",
+  "payload": {
+    "statement": "Illustrative sparse execution result; not an observed NOVA finding.",
+    "artifact_refs": [
+      "fixture-A",
+      "fixture-B"
+    ]
+  },
+  "scope": {
+    "domain": "compute",
+    "topics": [
+      "sparse"
+    ],
+    "assumptions": [
+      "synthetic"
+    ],
+    "restrictions": [
+      "Only the synthetic workload"
+    ]
+  },
+  "evidence": [
+    "fixture-A",
+    "fixture-B"
+  ],
+  "lineage": {
+    "parents": [],
+    "known_roots": [
+      "A",
+      "B"
+    ],
+    "complete": true
+  },
+  "uncertainty": {
+    "limitations": [
+      "No real benchmark"
+    ],
+    "unknowns": [
+      "Cross-domain applicability"
+    ]
+  },
+  "intent": "explore"
+}

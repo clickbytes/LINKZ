@@ -2,6 +2,7 @@
 
 | Version | Kind | Scientific validation |
 |---|---|---|
+| 0.0.2 | Concept reconstruction and workbench revision | Not started |
 | 0.0.1 | Initial proposal and illustrative demonstrator | Not started |
 
-No research release or validation percentage is inferred from this proposal.
+Proposal publication does not establish a scientific result.

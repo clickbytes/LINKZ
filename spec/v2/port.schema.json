@@ -1,0 +1,67 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:linkz:proposal:v2:port",
+  "title": "LINKZ v2 draft port",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "cell": {
+      "type": "string",
+      "minLength": 1
+    },
+    "direction": {
+      "enum": [
+        "input",
+        "output"
+      ]
+    },
+    "kinds": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "observation",
+          "hypothesis",
+          "evidence",
+          "result",
+          "algorithm",
+          "constraint",
+          "question",
+          "challenge",
+          "retraction",
+          "synthesis",
+          "decision",
+          "capability"
+        ]
+      }
+    },
+    "topics": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "schema_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "zone": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "required": [
+    "id",
+    "cell",
+    "direction",
+    "kinds",
+    "topics",
+    "schema_version",
+    "zone"
+  ],
+  "additionalProperties": false
+}
