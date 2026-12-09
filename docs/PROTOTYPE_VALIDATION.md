@@ -15,3 +15,5 @@ The exact committed v0.0.2 engine, app and embedded plan were read back through 
 Static review: 89 relative links across README, concept book, atlas and open questions resolved against the committed tree; all 19 SVG files (18 atlas diagrams plus overview compatibility copy) passed tag-balance and metadata checks. Four potentially long labels were shortened based on estimated text width, not measured browser typography. Static HTML binding checks found 106 unique IDs and no missing literal bindings. Canonical and embedded plan data matched exactly. All three original submodule pins were preserved. The local Python documentation checker is supplied for XML parsing and full checkout checks; it was not run against a local clone here.
 
 The synthetic engine additionally rejects reserved Cell identifiers that could collide with fixture graph records; it restricts custom identifiers to letters, digits and underscore. The tests remain authored checks, not independent scientific validation.
+
+The DOM harness source was committed after rerunning all 45 assertions against the revised engine. A real-browser acceptance gate remains open.
