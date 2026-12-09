@@ -37,7 +37,9 @@
     },
     "status": {
       "enum": [
+        "draft",
         "unverified",
+        "quarantined",
         "checked",
         "retracted",
         "superseded"
