@@ -7,3 +7,17 @@ LINKZ should transport repository-qualified IDs, immutable source revision and h
 ## Integration gate
 
 Preserve original findings, nulls and evidence lineage. Imported IDs refer to the dated handoff, not this repo's registry. Native tests/build, allocation of IDs and fresh frozen protocol are pending; do not promote or change existing status until those gates and review pass. No code, generated registers, pins, or release versions changed by this intake.
+
+## Provenance for the inheritance study
+
+15 December 2026 · External exploratory follow-up · [Physical property inheritance and emergence](https://github.com/clickbytes/HARMONY/tree/b26041f075ef99eaebfa29c7800c3da161c0b605/research/experiments/R-PROPERTY-INHERITANCE). The linked HARMONY archive contains the cited paths, assumptions, proofs, numerical controls and negative results.
+
+Use the pinned HARMONY commit above as a common lineage root. The dossier is an exploratory source. Its mirrors, derived figures and two algorithms on one grid do not constitute independent empirical confirmations.
+
+For each transfer retain repository and commit, internal archive path, SHA-256, statement, system boundary, observer, units, admissible inputs, retained fields, lost relations, target, horizon, error criterion, evidence level and dependencies. Separate an unavailable computation from contradictory evidence. Keep an unresolved scalar distinct from a known set of possibilities.
+
+Replay core/aggregate.json as a proposed fixture. Import the support {0,576} for W² while leaving the scalar unresolved. Adding the orientation resolves the scalar in a new observation version. Reimporting unchanged evidence should be idempotent. A withdrawal must flag only dependent conclusions and preserve the original history.
+
+Route kinematics to SPECIAL-THEORY-OF-OBJECTIVITY, conditions of recovery to OBJECTIVITY, typing to MATTER, scale loss to FRACTALS and reproduction to HARMONY. No automatic status promotion, solver activation or cross-repository updates are implied.
+
+**Evidence status.** Imported reference only. Reproduction in the source package does not confer native validation, independent peer review or release status. No accepted claim, version or runtime behaviour changes.
