@@ -1,0 +1,9 @@
+# External research knowledge transfer packet
+
+2026-12-15 · External exploratory research intake. No native claim ID, release, preregistration, or accepted solver is asserted. [Canonical hypothesis and limits](https://github.com/clickbytes/OBJECTIVITY/blob/main/docs/middle-ground.md) · [Raw evidence and replay](https://github.com/clickbytes/HARMONY/tree/main/research/experiments) · [Lab coordination](https://github.com/clickbytes/clickbytes/blob/main/physics/MIDDLE_GROUND_HANDOFF.md).
+
+LINKZ should transport repository-qualified IDs, immutable source revision and hashes, scoped statement, source reading level, status, assumptions, units/frame, observation map, evidence type, uncertainty, negative controls, dependencies, cost if known and next action. Same source archive ≠ independent replication. Example: import R-03 scoped adaptive moments and N-01 same-input/different-future as linked evidence, preserve 5,923 failures of one-scale selection. Import P-06 and N-09 together: misspecification rejection and lack of sensitivity at R. No privilege, graph acceptance, autonomous downstream execution, or deployment from imported evidence. Proposed deterministic fixture: two consumers with different scopes, repeated digest, contradictory/widened claim and scoped retraction; check idempotence, no status promotion, replay ordering and dependency lineage. Only after independently frozen tests; HARMONY owns capability acceptance, native projects own claims. Priority 6/10.
+
+## Integration gate
+
+Preserve original findings, nulls and evidence lineage. Imported IDs refer to the dated handoff, not this repo's registry. Native tests/build, allocation of IDs and fresh frozen protocol are pending; do not promote or change existing status until those gates and review pass. No code, generated registers, pins, or release versions changed by this intake.
